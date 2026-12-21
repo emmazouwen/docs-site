@@ -3,6 +3,7 @@ runtime:
 site:
   title: My Docs-as-Code Docs Site
   start_page: asciidoc::index.adoc
+  url: https://emmazouwen.github.io/docs-site
 content:
   sources:
   - url: https://github.com/emmazouwen/asciidoc.git
