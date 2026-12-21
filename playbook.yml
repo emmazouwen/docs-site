@@ -1,5 +1,5 @@
 site:
-  title: Docs Site
+  title: My Docs-as-Code Docs Site
   start_page: asciidoc::index.adoc
 content:
   sources:
