@@ -1,3 +1,5 @@
+runtime:
+  fetch: true
 site:
   title: My Docs-as-Code Docs Site
   start_page: asciidoc::index.adoc
@@ -7,7 +9,16 @@ content:
     branches: main
   - url: https://github.com/emmazouwen/antora.git
     branches: main
+network:
+  https_proxy: http://127.0.0.1:15236
+  http_proxy: http://127.0.0.1:15236
 ui:
   bundle:
     url: https://gitlab.com/antora/antora-ui-default/-/jobs/artifacts/HEAD/raw/build/ui-bundle.zip?job=bundle-stable
     snapshot: true
+  supplemental_files:
+  - path: ui.yml
+    contents: |
+      static_files:
+      - .nojekyll
+  - path: .nojekyll
