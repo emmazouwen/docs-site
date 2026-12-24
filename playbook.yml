@@ -10,7 +10,8 @@ content:
   - url: https://github.com/emmazouwen/asciidoc.git
     branches: main
   - url: https://github.com/emmazouwen/antora.git
-    branches: main
+    branches: main, antora-0,6
+    tags: antora-0.5
 ui:
   bundle:
     url: https://gitlab.com/antora/antora-ui-default/-/jobs/artifacts/HEAD/raw/build/ui-bundle.zip?job=bundle-stable
