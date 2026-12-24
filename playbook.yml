@@ -1,5 +1,7 @@
 runtime:
   fetch: true
+  log:
+    level: warn
 site:
   title: My Docs-as-Code Docs Site
   start_page: asciidoc::index.adoc
@@ -21,7 +23,6 @@ ui:
       - .nojekyll
   - path: .nojekyll
 urls:
-  html_extension_style: indexify
   latest_version_segment_strategy: redirect:to
   latest_version_segment: latest
 output:
